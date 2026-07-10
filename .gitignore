@@ -1,0 +1,16 @@
+# Build outputs
+sim
+run_tests
+*.o
+*.obj
+*.exe
+
+# Generated output
+sample_trial.csv
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
